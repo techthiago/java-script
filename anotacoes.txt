@@ -1,0 +1,23 @@
+JAVA SCRIPT
+    Dentro do próprio HTML, os Scripts precisam ser escritos dentro da Tag '<script>'
+
+INTRODUÇÃO
+
+    window.alert('Mensagem')    /ou/    alert('Mensagem')                                       = Pop-up da mensagem escrita entre () no site
+    window.confirm('Confirme apertando em ok ou cancele')                                       = Pop-up da mensagem escrita entre () no site e aparece opção de clicar em 'ok' ou 'cancel'
+    window.prompt('Qual o seu nome?')                                                           = Pop-up da mensagem escrita entre () no site e aparece uma caixa para escrever
+
+COMANDOS BÁSICOS
+
+    ARMAZENAMENTO DE DADOS (Variáveis e Tipos Primitivos)
+
+
+
+    TRATAMENTOS DE DADOS
+
+
+
+    OPERAÇÕES COM DADOS
+
+
+
