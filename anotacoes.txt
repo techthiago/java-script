@@ -10,8 +10,31 @@ INTRODUÇÃO
 COMANDOS BÁSICOS
 
     ARMAZENAMENTO DE DADOS (Variáveis e Tipos Primitivos)
+        Variáveis
+        
+            O identificador (ou seja o nome) da variável não pode COMEÇAR com número, apenas letras, $ e _
 
+            var nome1 = 'Thiago'                 = var -> variável / nome1 -> nome da variável / 'Thiago' -> conteúdo da variável
 
+        Tipos Primitivos (Tipos de Dados)
+            number
+                Infinity
+                NaN
+
+            string
+            
+            boolean
+
+            null
+
+            undefined
+
+            object
+                Array
+
+            function
+
+                                                            typeof nome da var                  = vai dizer qual o tipo de dado
 
     TRATAMENTOS DE DADOS
 
