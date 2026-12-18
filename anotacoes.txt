@@ -1,11 +1,14 @@
 JAVA SCRIPT
     Dentro do próprio HTML, os Scripts precisam ser escritos dentro da Tag '<script>'
 
-INTRODUÇÃO
+INTRODUÇÃO / Comandos Gerais meio aleatórios
 
     window.alert('Mensagem')    /ou/    alert('Mensagem')                                       = Pop-up da mensagem escrita entre () no site
     window.confirm('Confirme apertando em ok ou cancele')                                       = Pop-up da mensagem escrita entre () no site e aparece opção de clicar em 'ok' ou 'cancel'
     window.prompt('Qual o seu nome?')                                                           = Pop-up da mensagem escrita entre () no site e aparece uma caixa para escrever
+    document.write('tal coisa aqui legal')                                                      = Aparece no site mesmo o que tiver escrito
+    .replace('isso', 'aquilo')                                                                  = substitui oq ta nas primeiras aspas pela segunda coisa          
+
 
 COMANDOS BÁSICOS
 
@@ -14,7 +17,7 @@ COMANDOS BÁSICOS
         
             O identificador (ou seja o nome) da variável não pode COMEÇAR com número, apenas letras, $ e _
 
-            var nome1 = 'Thiago'                 = var -> variável / nome1 -> nome da variável / 'Thiago' -> conteúdo da variável
+            var nome1 = 'Thiago'                                                            = var -> variável / nome1 -> nome da variável / 'Thiago' -> conteúdo da variável
 
         Tipos Primitivos (Tipos de Dados)
             number
@@ -37,10 +40,42 @@ COMANDOS BÁSICOS
                                                             typeof nome da var                  = vai dizer qual o tipo de dado
 
     TRATAMENTOS DE DADOS
+        String -> Number    (transformar string em número)
+            Number.parseInt()  /ou/  Number.parseFloat()   /ou/   Number()
 
+                ex: var n1 = parseInt(prompt('Digite um número: '))
+
+        Number -> String    (transformar número em string)
+            String()     /ou/      n.toString()                 (n = oq eu quero que converta)
+ 
+        Formatando Strings (template strings)
+                    ${} = placeholder
+
+            var nome = 'thiago'
+            var idade = 24
+            var nota = 8.8
+                    `O aluno ${nome} com ${24} anos de idade, tirou ${8.8} na prova.`       (precisa ser entre crase (`assim`))
+
+            s.lenght                    = diz o tamanho da string / s = nome da variável string
+            s.toUpperCase()             = deixa a string completamente em letras maiúsculas / s = nome da variável string
+            s.toLowerCase()             = deixa a string completamente em letras minúsculas / s = nome da variável string
+
+                document.write(`Seu nome é ${nome} e ele tem ${nome.length} letras <br>`)                                                        = ele aceita tag de html dendo da crase
+                document.write(`Seu nome em maiúsculo é assim: ${nome.toUpperCase()}. <br>E em minúsculo é assim: ${nome.toLowerCase()}`)
+
+        Formatando Number
+
+            n.toFixed(número de casas que vai ter depois da vírgula)            = coloca 0 até completar o número de casas depois da vírgula escolhido
+
+                var n1 = Number(prompt('Escreva um número:'))
+                document.write(`O número escolhido foi: ${n1}. <br> E ele com 3 casas decimais é: ${n1.toFixed(3)}`)
+
+            n.toLocaleString('pt-BR', {style: 'currency', currency: 'BRL'})             = aleatório, mas é para colocar informações na string que vai indicar que é dinheiro R$
+                  |             |                 |                   |
+        localização mundial    pais            dinheiro          tipo de moeda
 
 
     OPERAÇÕES COM DADOS
-
+        Operadores:
 
 
