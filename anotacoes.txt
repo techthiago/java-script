@@ -19,25 +19,26 @@ COMANDOS BÁSICOS
 
             var nome1 = 'Thiago'                                                            = var -> variável / nome1 -> nome da variável / 'Thiago' -> conteúdo da variável
 
-        Tipos Primitivos (Tipos de Dados)
-            number
-                Infinity
-                NaN
+    Tipos Primitivos (Tipos de Dados)
+        number
+            Infinity
+            NaN
 
-            string
-            
-            boolean
+        string
+        
+        boolean
 
-            null
+        null
 
-            undefined
+        undefined
 
-            object
-                Array
+        object
+            Array
 
-            function
+        function
 
                                                             typeof nome da var                  = vai dizer qual o tipo de dado
+
 
     TRATAMENTOS DE DADOS
         String -> Number    (transformar string em número)
@@ -76,6 +77,30 @@ COMANDOS BÁSICOS
 
 
     OPERAÇÕES COM DADOS
-        Operadores:
+
+        Operadores  
+            Aritméticos
+                + = sonma-   *   /   % = É o resto da divisão inteira (ex: 5%2 = 1)
+                ** = Potência (ex: (cinco ao quadrado) 5**2 = 25)
+
+            Atribuição
+                var = atribui uma variável  (var a = 5 + 2)
+                    Auto-atribuições = altera o valor de uma variável
+                        ex: var n = 3   (aqui n = 3)
+                            n = n + 4   ou   n += 4    (aqui n = 7)
+                            n = n * 2   ou   n *= 2    (aqui n = 14)
+
+                    Incremento = quando precisa mexer no valor da variável em apenas 1
+                        ex: var x = 5
+                            x = x + 1   ou   x += 1   ou   x ++   <-- isso é o incremento
+                            x = x - 1   ou   x -= 1   ou   x --   <-----|
+
+            Relacionais
+
+
+            Lógicos
+
+
+            Ternário
 
 
